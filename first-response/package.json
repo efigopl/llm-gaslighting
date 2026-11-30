@@ -1,0 +1,24 @@
+{
+  "name": "first-response",
+  "version": "0.1.0",
+  "private": true,
+  "description": "OpenCode plugin: inserts a fixed or model-generated opening assistant reply into every request in a session.",
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "typecheck": "tsc --noEmit"
+  },
+  "exports": {
+    ".": "./index.ts"
+  },
+  "files": [
+    "index.ts"
+  ],
+  "dependencies": {
+    "@opencode/plugin": "^2.4.3"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "typescript": "^5.9.0"
+  }
+}

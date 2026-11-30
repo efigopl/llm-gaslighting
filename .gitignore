@@ -1,0 +1,16 @@
+node_modules/
+dist/
+*.tsbuildinfo
+
+# npm / bun / pnpm lockfiles are not committed: the plugin is installed by cloning
+package-lock.json
+bun.lock
+bun.lockb
+pnpm-lock.yaml
+yarn.lock
+
+.DS_Store
+Thumbs.db
+*.log
+.idea/
+.vscode/
